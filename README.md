@@ -1,6 +1,6 @@
 ## Hi, I'm Vibhore 👋
 
-**BOYA Fellow** at the [Kavli Institute for Astronomy and Astrophysics](https://kiaa.pku.edu.cn/), Peking University. I study active galactic nuclei and their role in galaxy evolution, and write Python pipelines that use large survey data (ILMT, DESI, ZTF, Gaia, Rubin LSST).
+**BOYA Fellow** at the [Kavli Institute for Astronomy and Astrophysics](https://kiaa.pku.edu.cn/), Peking University. I study active galactic nuclei and their role in galaxy evolution, and write Python pipelines that turn large survey data (ILMT, DESI, ZTF, Gaia, Rubin LSST) into science.
 
 [![Website](https://img.shields.io/badge/Website-vibhorenegi.github.io-0A66C2?style=flat-square)](https://vibhorenegi.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=h0OroEsAAAAJ&hl=en)
